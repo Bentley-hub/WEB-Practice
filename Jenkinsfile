@@ -41,7 +41,7 @@ pipeline {
         stage('Checking the app') {
             steps {
                 echo 'Testing the web app'
-                sh 'wget -q0- http://host.docker.internal:9000'
+                sh 'wget -qO- http://host.docker.internal:9000'
             }
         }       
     }
